@@ -1,0 +1,25 @@
+# Node.js / JavaScript .gitignore
+
+# dependencies
+node_modules/
+
+# optional npm/yarn/pnpm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# runtime files
+.env
+.env.*.local
+
+# build / output
+dist/
+build/
+coverage/
+
+# editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.dbnode_mo
